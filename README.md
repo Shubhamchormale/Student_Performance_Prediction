@@ -12,6 +12,17 @@ A Flask web application that predicts student performance scores (0–100) based
 * Problem Type: Supervised Machine Learning (Regression)
 * Target Value Final_Exam_Score
 
+
+
+Built an end-to-end ML regression pipeline on 5,000 student records to predict final exam scores (0–100) from study habits, attendance, sleep, previous GPA, and AI tool usage.
+
+Performed EDA, median imputation, one-hot encoding (9 features), and StandardScaler normalization; benchmarked 5 regression models and selected Linear Regression, achieving R² = 83.98% and MAE = 3.80 (outperforming SVR at 81.33%, Random Forest at 81.06%, KNN at 75.63%, and Decision Tree at 63.49%).
+
+Identified key drivers of performance: daily study hours correlated most strongly (r = 0.81), and using AI for Concept Understanding (r = 0.22) outperformed Direct Assignment Solving (r = −0.15).
+
+Deployed the serialized model (model.pkl, scaler.pkl) as a Flask web app (POST /predict) with input range validation, error handling, and bounded predictions.
+
+
 ## Project Structure
 ```text
 Student_Performance_prediction/
