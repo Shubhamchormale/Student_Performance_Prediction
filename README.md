@@ -2,11 +2,15 @@
 
 A Flask web application that predicts student performance scores (0–100) based on student study habits using a machine learning model.
 
-## Features
-- Predicts student scores (clamped between 0 and 100) via a web form
-- Validates user input and returns clear error messages (`400 Bad Request`) for invalid or missing values
-- Pre-trained model and scaler saved with pickle (`model.pkl`, `scaler.pkl`)
-- Simple web interface built with Flask and HTML templates
+# Problem Type
+
+* Machine Learning --> Supervised Learning Model 
+* Task --> Regression (outcome in Percentage
+* Domain: Education Technology (EdTech)
+* Technical Domain: Data Science and Machine Learning
+* Subdomain: Predictive Analytics
+* Problem Type: Supervised Machine Learning (Regression)
+* Target Value Final_Exam_Score
 
 ## Project Structure
 ```text
@@ -30,11 +34,9 @@ Student_Performance_prediction/
 - **Model Algorithm:** [e.g., Linear Regression / Random Forest / etc.]
 
 ## Dataset & Input Features
-- **Dataset:** `[Add full filename and source]`
+- **Dataset:** 
 - **Input Features:**
-  - `[Feature 1]`
-  - `[Feature 2]`
-  - `[Feature 3]`
+[ "Study_Hours_Per_Day","Attendance_Percentage","AI_Tools_Usage_Hours","Sleep_Hours_Per_Night","Previous_GPA","AI_Usage_Purpose_Concept Understanding","AI_Usage_Purpose_Direct Assignment Solving","AI_Usage_Purpose_Not Used","AI_Usage_Purpose_Summarization"]
 - **Target:** Student performance score (0–100)
 
 ## Getting Started
@@ -81,8 +83,8 @@ Then open `http://127.0.0.1:5001` in your browser.
 | `POST` | `/predict` | Accepts form inputs and returns the predicted score (0–100) |
 
 ## Model Performance
-- **Metric:** [e.g., R² Score / MAE / RMSE]
-- **Score:** [Add your test score here]
+- **Metric:** Linear Regression R2 Score 83.982188, MAE 3.803116
+
 
 ## Author
 - **Shubham Chormale**
