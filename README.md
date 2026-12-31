@@ -42,7 +42,7 @@ Student_Performance_prediction/
 - **Backend:** Python, Flask
 - **Frontend:** HTML (`templates/index.html`)
 - **Machine Learning:** [e.g., scikit-learn, pandas, numpy]
-- **Model Algorithm:** [e.g., Linear Regression / Random Forest / etc.]
+- **Model Algorithm:** Linear Regression,Decision Tree Regressor,Random Forest Regressor,Support Vector Regression (SVR)
 
 ## Dataset & Input Features
 - **Dataset:** 
